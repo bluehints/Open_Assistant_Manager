@@ -1,0 +1,7 @@
+<RCC version="1.0">
+<qresource prefix="/styles">
+    <file alias="main.qss">styles/main.qss</file>
+    <file alias="dark.qss">styles/dark.qss</file>
+    <file alias="light.qss">styles/light.qss</file>
+</qresource>
+</RCC>

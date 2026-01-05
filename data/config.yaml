@@ -1,0 +1,43 @@
+appearance:
+  font_size: 12
+  icon_theme: system
+  show_icons: true
+  theme: system
+application:
+  company: Open Assistant
+  name: Open资料助手
+  version: 2.0.0
+operations:
+  auto_refresh: true
+  confirm_delete: true
+  recursive_delete: true
+  use_system_trash: true
+performance:
+  async_loading: true
+  batch_size: 500
+  cache_enabled: true
+  cache_size: 10000
+  virtual_scroll: true
+recent:
+  max_recent: 10
+  projects:
+  - D:/desktop_backup
+  - D:/西双版纳机场四期改扩建项目新建站坪土石方、场道及附属工程项目/自绘表格/运输机场建设工程资料管理规程-场道工程
+  - D:/西双版纳机场四期改扩建项目T3航站楼、停车楼、高架桥及附属工程施工及管理总承包/图纸
+  - D:/desktop_backup/20260104/Open_Assistant_Manager/docs
+  - D:/Backup/我的文档/桌面/Open_Assistant_Manager
+  - D:/西双版纳机场四期改扩建项目新建站坪土石方、场道及附属工程项目/照片归档
+  - D:/
+  - D:/Backup/我的文档/桌面/测试
+  - D:/personal_study
+tree:
+  auto_expand_depth: 1
+  show_hidden_files: false
+  single_click_expand: false
+  sort_by: name
+  sort_order: ascending
+window:
+  geometry: null
+  height: 800
+  maximized: false
+  width: 1200

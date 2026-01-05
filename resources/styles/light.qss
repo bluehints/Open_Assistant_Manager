@@ -1,0 +1,405 @@
+/* 浅色主题样式表 */
+
+/* 定义CSS变量用于SVG图标 */
+* {
+    /* 工具栏图标颜色 */
+    --toolbar-icon-color: #1E88E5;
+    --toolbar-icon-hover-color: #1565C0;
+    --toolbar-icon-active-color: #0D47A1;
+    
+    /* 文件类型图标颜色 */
+    --folder-icon-color: #FFB300;
+    --file-icon-color: #1E88E5;
+    --file-icon-fill: #FFFFFF;
+    --file-icon-stroke: #1E88E5;
+    --locked-icon-color: #546E7A;
+    --encrypted-icon-color: #8E24AA;
+    
+    /* 特定文件类型图标颜色 */
+    --pdf-icon-stroke: #E53935;
+    --word-icon-stroke: #1565C0;
+    --excel-icon-stroke: #43A047;
+    --excel-icon-fill: #43A047;
+    --powerpoint-icon-stroke: #FB8C00;
+    --image-icon-stroke: #8E24AA;
+    --video-icon-stroke: #7B1FA2;
+    --audio-icon-stroke: #00838F;
+    --archive-icon-stroke: #5D4037;
+    --code-icon-stroke: #00838F;
+    
+    /* 操作图标颜色 */
+    --expand-icon-color: #43A047;
+    --collapse-icon-color: #FB8C00;
+    --refresh-icon-color: #00897B;
+    --delete-icon-color: #E53935;
+    --copy-icon-color: #039BE5;
+    --paste-icon-color: #43A047;
+    --cut-icon-color: #FFB300;
+}
+
+QWidget {
+    background-color: #FFFFFF;
+    color: #333333;
+    font-family: "Microsoft YaHei", sans-serif;
+    font-size: 12px;
+}
+
+/* 标题栏 */
+QMenuBar {
+    background-color: #F5F5F5;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+QMenuBar::item {
+    padding: 4px 8px;
+    background: transparent;
+}
+
+QMenuBar::item:selected {
+    background-color: #EEEEEE;
+}
+
+QMenuBar::item:pressed {
+    background-color: #E0E0E0;
+}
+
+/* 菜单 */
+QMenu {
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    padding: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+QMenu::item {
+    padding: 8px 32px 8px 12px;
+    border-radius: 6px;
+    margin: 2px;
+    font-size: 13px;
+}
+
+QMenu::item:selected {
+    background-color: #E3F2FD;
+    color: #1565C0;
+}
+
+QMenu::item:disabled {
+    color: #AAAAAA;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #EEEEEE;
+    margin: 6px 12px;
+}
+
+QMenu::icon {
+    padding-left: 6px;
+}
+
+/* 工具栏 */
+QToolBar {
+    background-color: #FAFAFA;
+    border: none;
+    padding: 6px;
+    spacing: 6px;
+}
+
+QToolBar QToolButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 8px;
+    margin: 2px;
+    min-width: 24px;
+    min-height: 24px;
+}
+
+QToolBar QToolButton:hover {
+    background-color: #F0F9FF;
+    border-color: #E1F0FF;
+}
+
+QToolBar QToolButton:pressed {
+    background-color: #E3F2FD;
+    border-color: #BBDEFB;
+}
+
+QToolBar::separator {
+    width: 1px;
+    background-color: #DDDDDD;
+    margin: 4px;
+}
+
+/* 树状视图 */
+QTreeView, QTreeWidget {
+    background-color: #FFFFFF;
+    alternate-background-color: #FAFAFA;
+    border: 1px solid #DDDDDD;
+    border-radius: 6px;
+    selection-background-color: #E3F2FD;
+    selection-color: #1565C0;
+}
+
+QTreeView::item, QTreeWidget::item {
+    padding: 6px;
+}
+
+QTreeView::item:hover, QTreeWidget::item:hover {
+    background-color: #F5F5F5;
+}
+
+QTreeView::item:selected, QTreeWidget::item:selected {
+    background-color: #E3F2FD;
+    color: #1565C0;
+}
+
+QTreeView::branch, QTreeWidget::branch {
+    background-color: transparent;
+}
+
+QTreeView::branch:open:has-children,
+QTreeWidget::branch:open:has-children {
+    image: url(:/icons/folder_open.png);
+}
+
+QTreeView::branch:closed:has-children,
+QTreeWidget::branch:closed:has-children {
+    image: url(:/icons/folder.png);
+}
+
+/* 按钮 */
+QPushButton {
+    background-color: white;
+    border: 1px solid #DDDDDD;
+    border-radius: 6px;
+    padding: 8px 16px;
+    color: #333333;
+    font-weight: 500;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+QPushButton:hover {
+    background-color: #F8F8F8;
+    border-color: #CCCCCC;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+QPushButton:pressed {
+    background-color: #F0F0F0;
+    border-color: #AAAAAA;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) inset;
+}
+
+QPushButton:disabled {
+    background-color: #F8F8F8;
+    border-color: #EEEEEE;
+    color: #AAAAAA;
+    box-shadow: none;
+}
+
+/* 工具栏按钮 */
+QToolButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+QToolButton:hover {
+    background-color: #F0F9FF;
+    border-color: #E1F0FF;
+}
+
+QToolButton:pressed {
+    background-color: #E3F2FD;
+    border-color: #BBDEFB;
+}
+
+/* 输入框 */
+QLineEdit, QTextEdit, QPlainTextEdit {
+    background-color: white;
+    border: 1px solid #DDDDDD;
+    border-radius: 6px;
+    padding: 8px 12px;
+    selection-background-color: #E3F2FD;
+    selection-color: #1565C0;
+    font-size: 13px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus {
+    border-color: #42A5F5;
+    border-width: 2px;
+    box-shadow: 0 0 0 3px rgba(66, 165, 245, 0.1);
+}
+
+QLineEdit:disabled, QTextEdit:disabled, QPlainTextEdit:disabled {
+    background-color: #F8F8F8;
+    color: #AAAAAA;
+}
+
+/* 组合框 */
+QComboBox {
+    background-color: white;
+    border: 1px solid #DDDDDD;
+    border-radius: 6px;
+    padding: 8px 12px;
+    padding-right: 24px;
+    min-width: 8em;
+    font-size: 13px;
+}
+
+QComboBox:hover {
+    border-color: #CCCCCC;
+}
+
+QComboBox:focus {
+    border-color: #42A5F5;
+    border-width: 2px;
+    box-shadow: 0 0 0 3px rgba(66, 165, 245, 0.1);
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 24px;
+    border-left: 1px solid #DDDDDD;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+QComboBox::down-arrow {
+    image: url(:/icons/down_arrow.png);
+    width: 14px;
+    height: 14px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: white;
+    border: 1px solid #DDDDDD;
+    border-radius: 6px;
+    selection-background-color: #E3F2FD;
+    selection-color: #1565C0;
+    padding: 6px;
+    font-size: 13px;
+}
+
+/* 滚动条 */
+QScrollBar:vertical {
+    background-color: #F8F8F8;
+    width: 14px;
+    border-radius: 7px;
+    margin: 3px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #CCCCCC;
+    border-radius: 7px;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #AAAAAA;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background-color: #F8F8F8;
+    height: 14px;
+    border-radius: 7px;
+    margin: 3px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #CCCCCC;
+    border-radius: 7px;
+    min-width: 24px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #AAAAAA;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* 对话框 */
+QDialog {
+    background-color: #FFFFFF;
+}
+
+QDialog QLabel {
+    color: #333333;
+}
+
+/* 状态栏 */
+QStatusBar {
+    background-color: #FAFAFA;
+    border-top: 1px solid #DDDDDD;
+}
+
+QStatusBar QLabel {
+    color: #666666;
+}
+
+/* 进度条 */
+QProgressBar {
+    border: 1px solid #DDDDDD;
+    border-radius: 6px;
+    text-align: center;
+    background-color: #F5F5F5;
+}
+
+QProgressBar::chunk {
+    background-color: #42A5F5;
+    border-radius: 5px;
+}
+
+/* 复选框 */
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+}
+
+QCheckBox::indicator:unchecked {
+    image: url(:/icons/checkbox_unchecked.png);
+}
+
+QCheckBox::indicator:checked {
+    image: url(:/icons/checkbox_checked.png);
+}
+
+QCheckBox::indicator:unchecked:hover {
+    image: url(:/icons/checkbox_unchecked_hover.png);
+}
+
+QCheckBox::indicator:checked:hover {
+    image: url(:/icons/checkbox_checked_hover.png);
+}
+
+/* 单选按钮 */
+QRadioButton::indicator {
+    width: 18px;
+    height: 18px;
+}
+
+QRadioButton::indicator:unchecked {
+    image: url(:/icons/radio_unchecked.png);
+}
+
+QRadioButton::indicator:checked {
+    image: url(:/icons/radio_checked.png);
+}
+
+QRadioButton::indicator:unchecked:hover {
+    image: url(:/icons/radio_unchecked_hover.png);
+}
+
+QRadioButton::indicator:checked:hover {
+    image: url(:/icons/radio_checked_hover.png);
+}
