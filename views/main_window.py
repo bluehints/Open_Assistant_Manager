@@ -304,7 +304,7 @@ class MainWindow(QMainWindow):
             if item.widget():
                 item.widget().deleteLater()
 
-        placeholder = QLabel("选择文件进行预览\n\n支持 Office 文档原生集成预览")
+        placeholder = QLabel("选择文件进行预览\n\n支持图片、PDF、文本等文件预览")
         placeholder.setStyleSheet("""
             QLabel {
                 color: #999999;

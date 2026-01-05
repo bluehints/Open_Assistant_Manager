@@ -41,10 +41,6 @@ class PreviewManager:
         if ext == '.pdf':
             return 'pdf'
 
-        office_exts = ['.doc', '.docx', '.xls', '.xlsx', '.ppt', '.pptx']
-        if ext in office_exts:
-            return 'office'
-
         return 'unknown'
 
     def create_preview_widget(self, file_path: str) -> Optional[QWidget]:
@@ -57,9 +53,6 @@ class PreviewManager:
         elif service_name == 'pdf':
             from services.pdf_preview_service import PDFPreviewWidget
             self._current_widget = PDFPreviewWidget()
-        elif service_name == 'office':
-            from services.native_preview_service import NativePreviewWidget
-            self._current_widget = NativePreviewWidget()
         else:
             from services.native_preview_service import SimplePreviewWidget
             self._current_widget = SimplePreviewWidget()

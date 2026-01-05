@@ -408,9 +408,7 @@ class UnifiedPreviewManager:
         """创建预览控件"""
         ext = os.path.splitext(file_path)[1].lower()
 
-        if ext in ['.doc', '.docx', '.xls', '.xlsx', '.ppt', '.pptx']:
-            self._current_widget = NativePreviewWidget()
-        elif ext in ['.png', '.jpg', '.jpeg', '.gif', '.bmp', '.webp', '.ico']:
+        if ext in ['.png', '.jpg', '.jpeg', '.gif', '.bmp', '.webp', '.ico']:
             self._current_widget = ImageSimplePreviewWidget()
         elif ext == '.pdf':
             self._current_widget = PDFSimplePreviewWidget()
